@@ -10,7 +10,7 @@ Here is the list of all the available cache modes:
 | Mode | Description |
 | --- | --- |
 | `CacheMode.None` | No Caching applied. |
-| `CacheMode.Keyword` | Caches all the repetitive type names and as well as fields/properties names and replace them with some value that the parser understands. |
+| `CacheMode.Keyword` | Caches all the repetitive type names and as well as fields/properties names. It first make a map with those strings and then map then with an appropriate value that represents those data strings. |
 
 
 ### ClassSaver's primitive datatype
