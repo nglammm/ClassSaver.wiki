@@ -1,3 +1,6 @@
+> [!WARN]
+> The documentation is still a WIP.
+
 ## Introduction
 
 Welcome to the ClassSaver wiki!
