@@ -1,4 +1,4 @@
-> [!WARN]
+> [!WARNING]
 > The documentation is still a WIP.
 
 ## Introduction
