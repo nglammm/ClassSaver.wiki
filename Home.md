@@ -1,5 +1,5 @@
 > [!WARNING]
-> The documentation is still a WIP.
+> The documentation is still a WIP. **THE PROJECT ITSELF IS NOT READY FOR PRODUCTION YET SO DON'T USE**
 
 ## Introduction
 
