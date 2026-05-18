@@ -1,7 +1,7 @@
 # Initialize
 
 > [!WARNING]
-> You must provide provide the allowed types array on initialize so that the parser knows if the types it recieved is correct or not to prevent any hacks such as code injection. Those types should match all the types you passed in the `ClassSerializer`.
+> You must declare the allowed types on initialize so that the parser knows if the types assembly names it received is correct or not to prevent any hacks such as code injection or data corrupting. Those types should match all the types you passed in the `ClassSerializer`.
 
 There are 2 ways to initialise a `ClassParser`, which is stated below.
 
