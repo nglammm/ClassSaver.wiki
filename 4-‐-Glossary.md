@@ -38,7 +38,7 @@ All the types that ClassSaver considered as *primitive*:
 
 ### ClassSaver's supported datatypes
 
-ClassSaver supports serializing those data structures:
+ClassSaver supports the following datatypes:
 
 | Type name | Full name |
 | --- | :---: |
@@ -58,7 +58,7 @@ ClassSaver supports serializing those data structures:
 | `string` | `System.String` |
 | `ISerializable` | `ClassSaver.ISerializable` (interface) |
 
-For `ICollection`s, ClassSaver also supports the following interfaces:
+ClassSaver also supports the following interfaces:
 
 | Interface name | Full name |
 | --- | :---: |
