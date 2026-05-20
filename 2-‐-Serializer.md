@@ -33,6 +33,9 @@ For a list of available cache modes, click [here](https://github.com/nglammm/Cla
 
 ## Serialize
 
+> [!WARNING]
+> If a field/property has an unsupported data type ([supported datatype list](https://github.com/nglammm/ClassSaver/wiki/4-%E2%80%90-Glossary#classsavers-supported-datatypes)) (excluding classes/structs definitions), the serializer would throw an error.
+
 In a class/struct, the serializer will serialize:
 - public fields/properties,
 - all fields/properties with attribute `[ForceSerialize]`.
