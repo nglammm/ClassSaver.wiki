@@ -26,8 +26,8 @@ public class DemoClass
 
 | Method | Description |
 | -- | -- |
-| `Serialize<T>(T desiredObj, Stream dataStream, CacheMode cacheMode = CacheMode.None)` |  This will serialize the object `desiredObj` with the declared type `T` to the stream `dataStream`, with the serializing cache mode `cacheMode`. |
-| `Serialize(object desiredObj, Stream dataStream, CacheMode cacheMode = CacheMode.None)`  | Similar to the above method, but without the need of specifying the type `T`.     |
+| `void Serialize<T>(T desiredObj, Stream dataStream, CacheMode cacheMode = CacheMode.None)` |  This will serialize the object `desiredObj` with the declared type `T` to the stream `dataStream`, with the serializing cache mode `cacheMode`. |
+| `void Serialize(object desiredObj, Stream dataStream, CacheMode cacheMode = CacheMode.None)`  | Similar to the above method, but without the need of specifying the type `T`.     |
 
 For a list of available cache modes, click [here](https://github.com/nglammm/ClassSaver/wiki/5-%E2%80%90-Glossary#cachemode).
 
@@ -51,13 +51,13 @@ using ClassSaver;
 public class A
 {
     [ForceSerialize]
-    private object serializedField;
+    private string serializedField = "serialized";
 
     [DoNotSerialize]
-    public object discardedField;
+    public string discardedField = "not serialized";
 
     [ForceSerialize]
-    public object nullField = null;
+    public object? nullField = null;
 }
 ```
 
