@@ -58,7 +58,7 @@ ClassSaver supports serializing those data structures:
 | `string` | `System.String` |
 | `ISerializable` | `ClassSaver.ISerializable` (interface) |
 
-For `ICollection`s, ClassSaver also parse the following interfaces:
+For `ICollection`s, ClassSaver also supports the following interfaces:
 
 | Interface name | Full name |
 | --- | :---: |
